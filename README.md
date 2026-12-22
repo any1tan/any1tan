@@ -1,0 +1,35 @@
+# Any1Tan
+
+Local-first **developer guardrails**, **offline finance & healthcare EDI parsers**, and **privacy-first Mac apps**.
+
+Every open-source repo below is MIT-licensed, runs strictly locally with zero telemetry, and ships prebuilt releases you can verify right away. Pro desktop and web companions unlock batch workflows, OCR, and formatted deliverables.
+
+---
+
+## Developer & AI Engineering Guardrails
+
+| Repository | What It Does (Free, MIT) | Install | Companion / Pro |
+| --- | --- | --- | --- |
+| [pg-migration-lock-guard](https://github.com/any1tan/pg-migration-lock-guard) | Flags PostgreSQL table locks, rewrites, missing timeouts & `CONCURRENTLY` transaction hazards (Prisma, Drizzle, Flyway, Alembic) | [Open VSX](https://open-vsx.org/extension/any1tan/pg-migration-lock-guard) · [Releases](https://github.com/any1tan/pg-migration-lock-guard/releases/latest) · CLI | [CodexTheme Developer Tools](https://codextheme.tools/developer-tools/) |
+| [agent-skill-mcp-linter](https://github.com/any1tan/agent-skill-mcp-linter) | Lints `SKILL.md`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules` & `mcp.json` for secrets, broken links, schema errors & token budgets | [Open VSX](https://open-vsx.org/extension/any1tan/agent-skill-mcp-linter) · [Releases](https://github.com/any1tan/agent-skill-mcp-linter/releases/latest) · CLI | [Skill Validator](https://codextheme.tools/tools/skill-md-validator/) · [Pricing](https://codextheme.tools/pricing) |
+| [survey-codebook-diff](https://github.com/any1tan/survey-codebook-diff) | Compares SPSS `.sav`/`.zsav` & Stata `.dta` codebooks locally to catch missing-code & value-label drift before merges | [Open VSX](https://open-vsx.org/extension/any1tan/survey-codebook-diff) · [Releases](https://github.com/any1tan/survey-codebook-diff/releases/latest) | **StatTableDesk** ([Mac](https://scrollytellinggenerator.com/mac) · [App Store](https://apps.apple.com/us/app/stattabledesk-sav-dta/id6841832475?mt=12)) |
+
+## Offline Finance & Healthcare EDI Parsers
+
+| Repository | What It Does (Free, MIT) | Install | Companion / Pro |
+| --- | --- | --- | --- |
+| [era835-denial-decoder](https://github.com/any1tan/era835-denial-decoder) | Offline X12 835 CARC/RARC denial code lookup & integer-cent claim balance checker (Chrome/Edge MV3 + CLI) | [Releases](https://github.com/any1tan/era835-denial-decoder/releases/latest) · CLI | **ERA835Desk (`$49.99`)** ([Mac](https://era835viewer.com/mac/) · [App Store](https://apps.apple.com/us/app/era835desk-remittance-review/id6841830911?mt=12)) · [Web](https://era835viewer.com/) |
+| [ledger-paste-qbo](https://github.com/any1tan/ledger-paste-qbo) | Offline CSV/TSV bank statement reconciler with duplicate/gap checks & CSV/IIF/QBO export (Chrome/Edge MV3 + CLI) | [Releases](https://github.com/any1tan/ledger-paste-qbo/releases/latest) · CLI | **LedgerLocal (`$39.99`)** ([Mac](https://bankstatementextractor.com/mac) · [App Store](https://apps.apple.com/us/app/ledgerlocal-bank-statements/id6841832311?mt=12)) · [PDF OCR Web](https://bankstatementextractor.com/) |
+| [folio-reconcile-preview](https://github.com/any1tan/folio-reconcile-preview) | Offline BAI2, MT940, ACH/NACHA & X12 835 control checker for Google Sheets & Excel | [Releases](https://github.com/any1tan/folio-reconcile-preview/releases/latest) | **LedgerLocal** & **ERA835Desk** |
+
+## Local-First Image Privacy Tools
+
+| Repository | What It Does (Free, MIT) | Install | Companion / Pro |
+| --- | --- | --- | --- |
+| [puremeta-stripper](https://github.com/any1tan/puremeta-stripper) | Losslessly inspects & strips PNG/JPEG/WebP EXIF, GPS, AI prompts & provenance containers (Chrome/Edge MV3 + CLI) | [Releases](https://github.com/any1tan/puremeta-stripper/releases/latest) · CLI | **PureMeta (`$19.99`)** ([App Store](https://apps.apple.com/us/app/puremeta-photo-metadata/id6841833319?mt=12)) · **Photo Privacy Desk (`$14.99`)** ([App Store](https://apps.apple.com/us/app/photo-privacy-desk/id6841835917?mt=12)) |
+| [puremeta-vault-guard](https://github.com/any1tan/puremeta-vault-guard) | Obsidian plugin to clean image attachments and lint Markdown agent rules/skills locally | [Releases](https://github.com/any1tan/puremeta-vault-guard/releases/latest) | [PureMeta for Mac](https://makehalftone.com/mac/) |
+
+---
+
+- Website: [any1tan.com](https://any1tan.com/)
+- Open VSX Publisher: [open-vsx.org/namespace/any1tan](https://open-vsx.org/extension/any1tan/pg-migration-lock-guard)
