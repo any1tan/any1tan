@@ -6,6 +6,13 @@ Every open-source repo below is MIT-licensed, runs strictly locally with zero te
 
 ---
 
+## Live Model Context Protocol (MCP) Servers
+
+Connect Claude Desktop, Cursor, Windsurf, or Cline directly to our zero-install Streamable HTTP or offline local `stdio` MCP servers:
+
+- **[any1tan/mcp-servers](https://github.com/any1tan/mcp-servers)** · **[mcp.any1tan.com](https://mcp.any1tan.com/)** ([`/.well-known/mcp.json`](https://mcp.any1tan.com/.well-known/mcp.json)) — 7 live Streamable HTTP MCP endpoints + 1-click client configs.
+- **[ERA835 Denial Decoder MCP](https://github.com/any1tan/era835-denial-decoder)** (`https://api.any1tan.com/mcp/era835` + offline `stdio`) — Zero-PHI `X12 835` remittance denial parser (`BPR`/`CLP`/`CAS`), exact integer-cent claim balancer, and `CARC`/`RARC` lookup ([era835viewer.com](https://era835viewer.com/)).
+
 ## Developer & AI Engineering Guardrails
 
 | Repository | What It Does (Free, MIT) | Install | Companion / Pro |
