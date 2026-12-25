@@ -11,13 +11,13 @@ Every open-source repo below is MIT-licensed, runs strictly locally with zero te
 Connect Claude Desktop, Cursor, Windsurf, or Cline directly to our zero-install Streamable HTTP or offline local `stdio` MCP servers:
 
 - **[any1tan/mcp-servers](https://github.com/any1tan/mcp-servers)** · **[mcp.any1tan.com](https://mcp.any1tan.com/)** ([`/.well-known/mcp.json`](https://mcp.any1tan.com/.well-known/mcp.json)) — 7 live Streamable HTTP MCP endpoints + 1-click client configs.
-- **[ERA835 Denial Decoder MCP](https://github.com/any1tan/era835-denial-decoder)** (`https://api.any1tan.com/mcp/era835` + offline `stdio`) — Zero-PHI `X12 835` remittance denial parser (`BPR`/`CLP`/`CAS`), exact integer-cent claim balancer, and `CARC`/`RARC` lookup ([era835viewer.com](https://era835viewer.com/)).
+- **[ERA 835 Stateless MCP Server](https://github.com/any1tan/era835-mcp-server)** & **[ERA835 Denial Decoder](https://github.com/any1tan/era835-denial-decoder)** (`https://api.any1tan.com/mcp/era835` + offline `stdio`) — Zero-PHI `X12 835` remittance denial parser (`BPR`/`CLP`/`CAS`), exact integer-cent claim balancer, and `CARC`/`RARC` lookup ([era835viewer.com](https://era835viewer.com/)).
 
 ## Developer & AI Engineering Guardrails
 
 | Repository | What It Does (Free, MIT) | Install | Companion / Pro |
 | --- | --- | --- | --- |
-| [pg-migration-lock-guard](https://github.com/any1tan/pg-migration-lock-guard) | Flags PostgreSQL table locks, rewrites, missing timeouts & `CONCURRENTLY` transaction hazards (Prisma, Drizzle, Flyway, Alembic) | [Open VSX](https://open-vsx.org/extension/any1tan/pg-migration-lock-guard) · [Releases](https://github.com/any1tan/pg-migration-lock-guard/releases/latest) · CLI | [CodexTheme Developer Tools](https://codextheme.tools/developer-tools/) |
+| [pg-migration-lock-guard](https://github.com/any1tan/pg-migration-lock-guard) | Flags PostgreSQL table locks, rewrites, missing timeouts & `CONCURRENTLY` transaction hazards (Prisma, Drizzle, Flyway, Alembic) | [Open VSX](https://open-vsx.org/extension/any1tan/pg-migration-lock-guard) · [Releases](https://github.com/any1tan/pg-migration-lock-guard/releases/latest) · CLI | **Team CI Gate (`$39`)** ([CI Pack](https://codextheme.tools/tools/postgres-migration-lock-checker/#ci-pack) · [Pricing](https://codextheme.tools/pricing)) |
 | [agent-skill-mcp-linter](https://github.com/any1tan/agent-skill-mcp-linter) | Lints `SKILL.md`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules` & `mcp.json` for secrets, broken links, schema errors & token budgets | [Open VSX](https://open-vsx.org/extension/any1tan/agent-skill-mcp-linter) · [Releases](https://github.com/any1tan/agent-skill-mcp-linter/releases/latest) · CLI | [Skill Validator](https://codextheme.tools/tools/skill-md-validator/) · [Pricing](https://codextheme.tools/pricing) |
 | [survey-codebook-diff](https://github.com/any1tan/survey-codebook-diff) | Compares SPSS `.sav`/`.zsav` & Stata `.dta` codebooks locally to catch missing-code & value-label drift before merges | [Open VSX](https://open-vsx.org/extension/any1tan/survey-codebook-diff) · [Releases](https://github.com/any1tan/survey-codebook-diff/releases/latest) | **StatTableDesk** ([Mac](https://scrollytellinggenerator.com/mac) · [App Store](https://apps.apple.com/us/app/stattabledesk-sav-dta/id6841832475?mt=12)) |
 
@@ -35,6 +35,15 @@ Connect Claude Desktop, Cursor, Windsurf, or Cline directly to our zero-install 
 | --- | --- | --- | --- |
 | [puremeta-stripper](https://github.com/any1tan/puremeta-stripper) | Losslessly inspects & strips PNG/JPEG/WebP EXIF, GPS, AI prompts & provenance containers (Chrome/Edge MV3 + CLI) | [Releases](https://github.com/any1tan/puremeta-stripper/releases/latest) · CLI | **PureMeta (`$19.99`)** ([App Store](https://apps.apple.com/us/app/puremeta-photo-metadata/id6841833319?mt=12)) · **Photo Privacy Desk (`$14.99`)** ([App Store](https://apps.apple.com/us/app/photo-privacy-desk/id6841835917?mt=12)) |
 | [puremeta-vault-guard](https://github.com/any1tan/puremeta-vault-guard) | Obsidian plugin to clean image attachments and lint Markdown agent rules/skills locally | [Releases](https://github.com/any1tan/puremeta-vault-guard/releases/latest) | [PureMeta for Mac](https://makehalftone.com/mac/) |
+
+
+## Native macOS Utilities on the US Mac App Store
+
+| App | Workflow | Access |
+| --- | --- | --- |
+| **ResetBar** | Track rolling 5-hour & daily AI quota resets (Gemini, Claude, Codex) in your macOS menu bar | [US Mac App Store](https://apps.apple.com/us/app/resetbar/id6841837445?mt=12) · [Direct DMG (`$9.99` Pro)](https://gemini-resets.org/mac) |
+| **MeshPartDesk** | Offline multi-part `.3MF` & `.STL` 3D print plate inspector and manifold checker | [US Mac App Store](https://apps.apple.com/us/app/meshpartdesk-3mf-inspector/id6841834454?mt=12) · [Direct DMG (`$14.99` Pro)](https://cookiecutterstlgenerator.com/mac/) |
+| **Subtitle Offset Desk** | Shift `.SRT` & `.WebVTT` subtitle timestamps by exact ms/frame offsets offline | [US Mac App Store](https://apps.apple.com/us/app/subtitle-offset-desk/id6841835015?mt=12) · [Direct DMG (`$14.99` Pro)](https://headphonedelaytest.com/mac) |
 
 ---
 
