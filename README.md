@@ -12,6 +12,8 @@ Connect Claude Desktop, Cursor, Windsurf, or Cline directly to our zero-install 
 
 - **[any1tan/mcp-servers](https://github.com/any1tan/mcp-servers)** · **[mcp.any1tan.com](https://mcp.any1tan.com/)** ([`/.well-known/mcp.json`](https://mcp.any1tan.com/.well-known/mcp.json)) — 7 live Streamable HTTP MCP endpoints + 1-click client configs.
 - **[ERA 835 Stateless MCP Server](https://github.com/any1tan/era835-mcp-server)** & **[ERA835 Denial Decoder](https://github.com/any1tan/era835-denial-decoder)** (`https://api.any1tan.com/mcp/era835` + offline `stdio`) — Zero-PHI `X12 835` remittance denial parser (`BPR`/`CLP`/`CAS`), exact integer-cent claim balancer, and `CARC`/`RARC` lookup ([era835viewer.com](https://era835viewer.com/)).
+- **[MT940 & ISO 20022 camt.053 MCP Server](https://github.com/any1tan/mt940-camt053-mcp-server)** (offline `stdio` + CLI) — Zero-dependency SWIFT `MT940`/`MT942` & `camt.053` statement parser, BigInt penny-exact balance auditor, IBAN masker, and CSV/Web Connect `.QBO` converter ([mt940viewer.com](https://mt940viewer.com/) · [LedgerLocal on Mac App Store](https://apps.apple.com/us/app/ledgerlocal-bank-statements/id6841832311?mt=12)).
+- **[SPSS .SAV & Stata .DTA Codebook MCP Server](https://github.com/any1tan/sav-dta-mcp-server)** (offline `stdio` + CLI) — Zero-dependency binary `.sav` (`$FL2`) & `.dta` (`114`–`118`) codebook inspector, IRB-redacted row previewer, and multi-wave schema diff ([StatTableDesk on Mac App Store](https://apps.apple.com/us/app/stattabledesk/id6841832475?mt=12)).
 
 ## Developer & AI Engineering Guardrails
 
