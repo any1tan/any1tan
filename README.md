@@ -60,6 +60,12 @@ Connect Claude Desktop, Cursor, Windsurf, or Cline directly to our zero-install 
 | **GEO & AI-Search Visibility Auditor** | Deterministic 0–100 AI search citation audit (`robots.txt` AI bots, `/llms.txt`, `Offer`/`FAQPage` JSON-LD) | [GitHub](https://github.com/any1tan/geo-ai-visibility-auditor) · [Firefox AMO](https://addons.mozilla.org/en-US/firefox/user/20075944/) |
 | **BinanceReplyGen** | Intent-driven Binance Square reply drafts with manual posting & custom voices | [Firefox AMO](https://addons.mozilla.org/en-US/firefox/addon/binancereplygen/) · [Web](https://binancereplygen.any1tan.com/) |
 
+## Browser-Local Creative & Utility Tools
+
+| Tool | What It Does (Free, Browser-Local) | Live Tool & Technical Reference |
+| --- | --- | --- |
+| **Gemini Artist Styles Prompt Builder** | Compose Gemini Nano Banana 3 `@ArtistStyle` prompts locally with official presets, 4-stop `#HEX` palette locking, quoted typography & 2400×1350 Style Card PNG / Storyboard JSON export | [BulinVideo Prompt Builder](https://bulinvideo.com/gemini-artist-styles-prompt-builder/) · [Nano Banana 3 @ArtistStyle Guide](https://gist.github.com/any1tan/46423f54afe1aadbab20d0b6b3a6541a) |
+
 ---
 
 - Website: [any1tan.com](https://any1tan.com/)
