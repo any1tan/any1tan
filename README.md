@@ -47,6 +47,18 @@ Connect Claude Desktop, Cursor, Windsurf, or Cline directly to our zero-install 
 | **ResetBar** | Track rolling 5-hour & daily AI quota resets (Gemini, Claude, Codex) in your macOS menu bar | [US Mac App Store](https://apps.apple.com/us/app/resetbar/id6841837445?mt=12) · [Direct DMG (`$9.99` Pro)](https://gemini-resets.org/mac) |
 | **MeshPartDesk** | Offline multi-part `.3MF` & `.STL` 3D print plate inspector and manifold checker | [US Mac App Store](https://apps.apple.com/us/app/meshpartdesk-3mf-inspector/id6841834454?mt=12) · [Direct DMG (`$14.99` Pro)](https://cookiecutterstlgenerator.com/mac/) |
 | **Subtitle Offset Desk** | Shift `.SRT` & `.WebVTT` subtitle timestamps by exact ms/frame offsets offline | [US Mac App Store](https://apps.apple.com/us/app/subtitle-offset-desk/id6841835015?mt=12) · [Direct DMG (`$14.99` Pro)](https://headphonedelaytest.com/mac) |
+| **StitchJobDesk** | Offline `.DST` & `.PES` embroidery stitch counter, trim analyzer & shop quote estimator | [US Mac App Store](https://apps.apple.com/us/app/stitch-job-desk/id6841832456?mt=12) · [Direct DMG (`$24.99` Pro)](https://embroiderypricingcalculator.com/mac/) |
+
+
+## Browser Extensions (Chrome Web Store & Firefox Add-ons)
+
+| Extension | What It Does | Store / Direct |
+| --- | --- | --- |
+| **XReplyGen** (`5.0★`) | Draft replies, posts, threads & quote captions for X with your own point, custom voices & manual posting | [Chrome Web Store](https://chromewebstore.google.com/detail/gmkeohigegkmmjfpgdpabbpkngajojci) · [Web & Pro](https://xreplygen.any1tan.com/) |
+| **Portal Invoice Packager** | Package Stripe Billing Portal invoices into one clean ZIP archive & accounting CSV locally in your browser | [Chrome Web Store](https://chromewebstore.google.com/detail/npmkhhfgnlohbcfcclopcafilpjeijnl) · [Firefox AMO](https://addons.mozilla.org/en-US/firefox/user/20075944/) |
+| **CodexTheme Palette Bridge** | Sample live page colors locally, tune 4 theme roles & check WCAG contrast before exporting to CodexTheme Builder | [Chrome Web Store](https://chromewebstore.google.com/detail/pgfckgjoieclhkojfdpnlgiogcolkmma) · [Firefox AMO](https://addons.mozilla.org/en-US/firefox/user/20075944/) |
+| **GEO & AI-Search Visibility Auditor** | Deterministic 0–100 AI search citation audit (`robots.txt` AI bots, `/llms.txt`, `Offer`/`FAQPage` JSON-LD) | [GitHub](https://github.com/any1tan/geo-ai-visibility-auditor) · [Firefox AMO](https://addons.mozilla.org/en-US/firefox/user/20075944/) |
+| **BinanceReplyGen** | Intent-driven Binance Square reply drafts with manual posting & custom voices | [Firefox AMO](https://addons.mozilla.org/en-US/firefox/addon/binancereplygen/) · [Web](https://binancereplygen.any1tan.com/) |
 
 ---
 
